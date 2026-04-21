@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌌 Global Theme */
+body {
+  @apply bg-[#0b0f19] text-white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 🌟 Glass Card */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 🔥 Gradient Button */
+.btn-primary {
+  @apply px-6 py-2 rounded-lg font-semibold;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(79, 70, 229, 0.6);
+}
+
+.input-dark {
+  @apply w-full mb-3 px-3 py-2 rounded bg-[#111827] border border-gray-700 text-white;
+}
+
+.input-dark:focus {
+  border-color: #4f46e5;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary {
+  @apply px-6 py-2 rounded-lg font-semibold;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(79, 70, 229, 0.6);
+}
